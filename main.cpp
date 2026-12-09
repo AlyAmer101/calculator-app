@@ -1,19 +1,12 @@
 #include <iostream>
 using namespace std;
 
-int multiply(int a, int b)
-{
-    return (a * b);
-}
-
 int main()
 {
-    cout << "Student Grades System" << endl;
-    cout << "Student Grades System" << endl;
-    cout << "Student Grades System" << endl;
-    cout << "Student Grades System" << endl;
-    cout << "Student Grades System" << endl;
-    cout << "Student Grades System" << endl;
-    
+    cout << "Student: Ahmad" << endl;
+    cout << "Course: Git and GitHub" << endl;
+    cout << "Favorite Language: C++" << endl;
+    cout << "Mini Challenge Completed!" << endl;
+
     return 0;
 }
