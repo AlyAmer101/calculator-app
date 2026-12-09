@@ -8,6 +8,8 @@ int main()
     cout << "Favorite Language: C++" << endl;
     cout << "Mini Challenge Completed!" << endl;
     cout << "pass" << endl;
+    cout << "friend work" << endl;
+    
 
     return 0;
 }
